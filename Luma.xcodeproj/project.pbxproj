@@ -44,7 +44,7 @@ SWIFT_OPTIMIZATION_LEVEL = "-O";
 00000000000000000000001F = { isa = XCConfigurationList; buildConfigurations = (00000000000000000000002A,00000000000000000000002B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 00000000000000000000002A = { isa = XCBuildConfiguration; name = Debug; buildSettings = {
 CODE_SIGN_STYLE = Automatic;
-PRODUCT_BUNDLE_IDENTIFIER = com.sprusheeth.LumaMacro;
+PRODUCT_BUNDLE_IDENTIFIER = com.sprusheeth.Kroma;
 PRODUCT_NAME = Luma;
 SWIFT_VERSION = 5.0;
 SWIFT_OBJC_BRIDGING_HEADER = "Source/CaptureGuard.h";
