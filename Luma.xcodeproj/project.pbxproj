@@ -66,7 +66,7 @@ INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait
 }; };
 00000000000000000000002B = { isa = XCBuildConfiguration; name = Release; buildSettings = {
 CODE_SIGN_STYLE = Automatic;
-PRODUCT_BUNDLE_IDENTIFIER = com.sprusheeth.LumaMacro;
+PRODUCT_BUNDLE_IDENTIFIER = com.sprusheeth.Kroma;
 PRODUCT_NAME = Luma;
 SWIFT_VERSION = 5.0;
 SWIFT_OBJC_BRIDGING_HEADER = "Source/CaptureGuard.h";
